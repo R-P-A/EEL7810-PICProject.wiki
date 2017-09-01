@@ -4,3 +4,5 @@
 
 * This is some unordered options
 * Like this one
+
+Also check out our [[NewPage]]
