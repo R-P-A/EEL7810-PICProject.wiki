@@ -1,4 +1,4 @@
-This is a new sidebar
+**This is a new sidebar**
 
 [[Home]]
 
